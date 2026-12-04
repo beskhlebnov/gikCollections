@@ -18,14 +18,23 @@ npm install
 npm run dev
 ```
 
-Сборка production:
+Production-сборка:
 ```bash
 npm run build
 npm run preview
 ```
 
+## Публикация на GitHub Pages
+Сайт публикуется автоматически при каждом push в ветку `main`.
+
+1. Открой Settings → Pages в репозитории.
+2. В блоке Build and deployment выбери Source: **GitHub Actions**.
+3. Открой вкладку Actions и дождись завершения workflow **Deploy to GitHub Pages**.
+
+Адрес сайта: https://beskhlebnov.github.io/gikCollections/
+
 ## Хранение данных
 Сейчас это frontend-MVP без аккаунтов и облачной синхронизации: записи хранятся локально в браузере пользователя. Очистка данных браузера может удалить коллекцию. Для полноценной версии следующим этапом подключается Supabase (авторизация, PostgreSQL, синхронизация между устройствами).
 
-## Публикация
-Проект можно подключить к Vercel или Netlify: импортировать репозиторий, команда сборки `npm run build`, папка результата `dist`.
+## Технологии
+React, TypeScript, Vite, Lucide и GitHub Actions.
